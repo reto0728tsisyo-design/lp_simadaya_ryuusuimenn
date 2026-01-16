@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>シマダヤ 流水麺 | 火を使わず、すぐにおいしい夕食を</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F26601", // Shimadaya Brand Orange
+                        "accent-yellow": "#FFD966",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1a1f23",
+                        "border-cool": "#e5e7eb",
+                        "text-main": "#2d2d2d",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans JP", "Plus Jakarta Sans", "sans-serif"],
+                        "sans": ["Noto Sans JP", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Noto Sans JP', sans-serif; }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+        .text-shadow-custom {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3), 0 4px 12px rgba(0,0,0,0.2);
+        }
+        .hero-vignette {
+            background: linear-gradient(to right, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%);
+        }
+        .cta-overlay {
+            background: rgba(0, 0, 0, 0.6);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white transition-colors duration-300">
+<header class="fixed top-0 w-full z-50 glass-nav border-b border-border-cool dark:border-white/10 px-6 lg:px-40 py-4">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+    <img src="images/logo.png" alt="シマダヤ 流水麺" class="h-8 w-auto" />
+<h2 class="text-xl font-extrabold tracking-tight">シマダヤ <span class="text-[#1f4ba9]">流水麺</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#how-to">作り方</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#lineup">ラインナップ</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#quality">品質のこだわり</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#faq">よくある質問</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="relative h-screen min-h-[700px] w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 bg-right bg-cover" style='background-image: url("images/img-genre_02.webp"); background-position: center right;'>
+<div class="absolute inset-0 hero-vignette"></div>
+</div>
+<div class="relative z-10 w-full px-6 lg:px-40 max-w-[1400px] mx-auto">
+<div class="max-w-[750px] flex flex-col gap-8 text-white">
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-[1.3] tracking-tight text-shadow-custom">
+                    火を使わずに<br/>
+<span class="text-primary drop-shadow-lg">“ちゃんとおいしい”</span><br/>
+                    夕飯が用意できる——<br/>
+                    流水麺という選択
+                </h1>
+<p class="text-lg md:text-xl text-white/95 leading-relaxed max-w-[550px] font-medium text-shadow-custom">
+                    暑い夏の夜、お湯を沸かす手間はいりません。水でほぐすだけで、打ちたてのようなコシと喉ごし。キッチンを涼しく保ったまま、家族が喜ぶ食卓へ。
+                </p>
+<div class="flex flex-col sm:flex-row gap-5 mt-4">
+<a class="bg-primary text-white px-10 py-5 rounded-2xl text-xl font-bold shadow-2xl shadow-primary/40 hover:scale-105 hover:bg-orange-600 transition-all flex items-center justify-center gap-2" href="#lineup">
+                        商品ラインナップ
+                    </a>
+<a class="bg-white/10 backdrop-blur-lg text-white border-2 border-white/40 px-10 py-5 rounded-2xl text-xl font-bold hover:bg-white/20 transition-all flex items-center justify-center gap-2" href="https://www.shimadaya.co.jp/recipe/">
+<span class="material-symbols-outlined">menu_book</span>
+                        アレンジレシピ
+                    </a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-white/70">
+<span class="material-symbols-outlined text-4xl">expand_more</span>
+</div>
+</section>
+<section class="bg-white dark:bg-background-dark py-24 px-6 lg:px-40 border-b border-gray-100">
+<div class="max-w-[1200px] mx-auto text-center mb-16">
+<h2 class="text-3xl lg:text-4xl font-extrabold mb-4">夏の夕方、料理がしんどい…よくある悩み</h2>
+<p class="text-gray-600 dark:text-gray-400 text-lg">暑いキッチンに立つのは、それだけで重労働。そんなストレス、解消しませんか？</p>
+</div>
+<div class="mx-auto grid md:grid-cols-2 gap-8 justify-items-center w-fit max-w-none">
+<div class="bg-background-light dark:bg-white/5 p-8 rounded-2xl border border-gray-100 dark:border-white/10 shadow-sm hover:shadow-xl transition-shadow group">
+<div class="size-14 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">thermometer_gain</span>
+</div>
+<h3 class="text-xl font-bold mb-3">キッチンが暑い</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">お湯を沸かすだけで室温が上昇。汗だくで料理をする必要はもうありません。</p>
+</div>
+<div class="bg-background-light dark:bg-white/5 p-8 rounded-2xl border border-gray-100 dark:border-white/10 shadow-sm hover:shadow-xl transition-shadow group">
+<div class="size-14 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">schedule</span>
+</div>
+<h3 class="text-xl font-bold mb-3">時間がない</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">ゆで時間ゼロ。袋から出してすぐに食べられるから、忙しい夕方の強い味方です。</p>
+</div>
+<div class="bg-background-light dark:bg-white/5 p-8 rounded-2xl border border-gray-100 dark:border-white/10 shadow-sm hover:shadow-xl transition-shadow group">
+<div class="size-14 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">cleaning_services</span>
+</div>
+<h3 class="text-xl font-bold mb-3">後片付けを楽に</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">大きな鍋を洗う手間も、吹きこぼれの掃除も不要。最小限の道具で完結します。</p>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-40 bg-white dark:bg-background-dark" id="how-to">
+<div class="max-w-[1200px] mx-auto">
+<div class="bg-primary rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+<div class="lg:w-1/2 min-h-[620px] bg-white flex items-center justify-center">
+  <div class="relative w-full">
+    <img id="howto-image" src="images/imageshowto.png%20(1).png" alt="" class="w-full h-auto block"/>
+    <video id="howto-video" class="absolute"
+      data-x="350" data-y="110" data-w="265" data-h="150"
+      src="https://www.shimadaya.co.jp/assets/img/products/ryusui/img/about/241126ryusui.mp4" controls playsinline></video>
+  </div>
+</div>
+<div class="lg:w-1/2 p-12 lg:p-20 flex flex-col justify-center text-white">
+<h2 class="text-3xl lg:text-4xl font-black mb-6">水でほぐすだけ。<br/>ゆでないのに、満足できる麺ごはん</h2>
+<p class="text-white/80 text-lg mb-10 leading-relaxed">
+                        シマダヤ独自の製法で、あらかじめ最適な状態に茹であげています。冷たい水を通すだけで、打ちたての美味しさがよみがえります。
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<span class="flex-none size-10 rounded-full bg-white text-primary flex items-center justify-center font-bold text-xl shadow-lg">1</span>
+<div>
+<h4 class="font-bold text-xl">だして</h4>
+<p class="font-medium text-white/90">パッケージから麺を取り出します。</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<span class="flex-none size-10 rounded-full bg-white text-primary flex items-center justify-center font-bold text-xl shadow-lg">2</span>
+<div>
+<h4 class="font-bold text-xl">ほぐして</h4>
+<p class="font-medium text-white/90">ザルに入れ、冷たい水でさっとほぐします。</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<span class="flex-none size-10 rounded-full bg-white text-primary flex items-center justify-center font-bold text-xl shadow-lg">3</span>
+<div>
+<h4 class="font-bold text-xl">盛りつけるだけ</h4>
+<p class="font-medium text-white/90">お好みの具材をのせれば、3ステップで完成！</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-40 bg-white dark:bg-background-dark" id="quality">
+<div class="max-w-[1200px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-8">
+<div class="flex items-end gap-6 flex-wrap">
+<h2 class="text-4xl font-extrabold leading-tight text-black">老舗製麺メーカー<br/><span class="text-3xl underline decoration-primary decoration-2">シマダヤだから品質も安心</span></h2>
+<div class="bg-primary text-white px-5 py-2 rounded-2xl shadow-md inline-flex items-center gap-3 whitespace-nowrap">
+<span class="font-black text-lg leading-none italic">since 1931</span>
+<span class="text-white/80 text-[11px] font-bold uppercase tracking-widest">信頼の歴史</span>
+</div>
+</div>
+<p class="text-lg text-gray-600 dark:text-gray-400">
+                    手間は少なく、食感とおいしさはしっかり。1931年の創業以来、麺一筋で培ってきた技術が、この「ゆでずに美味しい」を実現しました。
+                </p>
+<div class="grid grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl">verified</span>
+<h4 class="font-bold">安全・安心を支える原材料調達</h4>
+<p class="text-sm text-gray-500">シマダヤグループでは、小麦粉等の主原料、澱粉等の副原料、スープ、具材、容器包材を始めとした安全・安心な原材料・資材の安定的な確保に努めています。</p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl">water_drop</span>
+<h4 class="font-bold">安全・安心にこだわった製造管理</h4>
+<p class="text-sm text-gray-500">シマダヤグループの製造工場では、安全・安心な商品をお届けするために、製造工程における異物除去装置の導入や製造現場の衛生管理・清掃、メンテナンス、微生物検査・官能検査等を実施しています。</p>
+</div>
+</div>
+<div class="p-5 bg-primary/5 rounded-2xl border-l-4 border-primary">
+<p class="text-base font-bold text-primary">いつものスーパーで買える“身近な主食”</p>
+<p class="text-sm text-gray-500 mt-1">お近くのスーパーの麺売り場で、お馴染みのパッケージを目印にお探しください。</p>
+</div>
+</div>
+<div class="relative group">
+<div class="w-full aspect-[2/3] bg-center bg-cover rounded-3xl overflow-hidden shadow-2xl border-8 border-white dark:border-gray-700" style='background-image: url("images/img-quality.webp");'>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-40 bg-gray-50/50 dark:bg-white/5" id="lineup">
+<div class="max-w-[1200px] mx-auto text-center mb-16">
+<h2 class="text-3xl lg:text-4xl font-extrabold mb-4">商品ラインナップ</h2>
+<div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+<p class="text-gray-600 dark:text-gray-400 text-lg">うどん・そばの2タイプ。献立に合わせて選べます。</p>
+</div>
+<div class="max-w-[1200px] mx-auto grid md:grid-cols-2 gap-8 justify-items-center w-fit">
+<div class="bg-white dark:bg-background-dark rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group border border-gray-100 dark:border-white/10">
+<div class="aspect-[4/3] bg-gray-100 overflow-hidden flex items-center justify-center">
+<img alt="流水麺 うどん" class="max-w-full max-h-full object-contain transition-transform duration-500" src="images/udon.png"/>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold mb-3">・「流水麺」国産小麦粉使用 うどん ２人前</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed text-sm">
+                        もっちりとした弾力と、ツルンとした喉ごしが特徴。冷やしうどんはもちろん、サラダうどんにも最適です。
+                    </p>
+<a class="mt-6 inline-flex items-center text-primary font-bold gap-1 cursor-pointer" href="https://www.shimadaya.co.jp/products/category/chilled/udon/009739/">
+<span>詳細を見る</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all group border border-gray-100 dark:border-white/10">
+<div class="aspect-[4/3] bg-gray-100 overflow-hidden flex items-center justify-center">
+<img alt="流水麺 そば" class="max-w-full max-h-full object-contain transition-transform duration-500" src="images/soba.png"/>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-bold mb-3">・「流水麺」国産そば粉使用 そば ２人前</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed text-sm">
+                        挽きたてのような豊かな香りと、歯切れの良さを両立。本格的なお蕎麦の味わいを、家庭で手軽に楽しめます。
+                    </p>
+<a class="mt-6 inline-flex items-center text-primary font-bold gap-1 cursor-pointer" href="https://www.shimadaya.co.jp/products/category/chilled/soba/009654/">
+<span>詳細を見る</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-40 bg-white dark:bg-background-dark" id="faq">
+<div class="max-w-[800px] mx-auto">
+<h2 class="text-3xl font-extrabold mb-12 text-center">よくある質問</h2>
+<div class="space-y-4">
+<details class="group bg-white dark:bg-white/5 rounded-xl border border-gray-100 dark:border-white/10 p-6 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer">
+<summary class="flex items-center justify-between font-bold text-lg">
+<span>本当にゆでなくて大丈夫なのですか？</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-primary">expand_more</span>
+</summary>
+<p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+                        「流水麺」は、ゆでないことを前提につくられているため、水またはスープでほぐすだけでおいしく召しあがることができます。
+                    </p>
+</details>
+<details class="group bg-white dark:bg-white/5 rounded-xl border border-gray-100 dark:border-white/10 p-6 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer">
+<summary class="flex items-center justify-between font-bold text-lg">
+<span>水で洗わずにそのまま食べられますか？</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-primary">expand_more</span>
+</summary>
+<p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+                        水やスープでほぐしてお召し上がり頂くことを前提に作られています。美味しくお召し上がり頂くためにも水やスープでほぐしてお召し上がりください。
+                    </p>
+</details>
+<details class="group bg-white dark:bg-white/5 rounded-xl border border-gray-100 dark:border-white/10 p-6 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer">
+<summary class="flex items-center justify-between font-bold text-lg">
+<span>保存方法を教えてください。</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-primary">expand_more</span>
+</summary>
+<p class="mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+                        要冷蔵の商品です。冷蔵庫で保管し、パッケージに記載されている消費期限内にお召し上がりください。
+                    </p>
+</details>
+</div>
+</div>
+</section>
+<section class="relative w-full overflow-hidden">
+<div class="absolute inset-0 bg-center bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaCsIXoVfeX8bBXdq8i5s1a0EFbp4RjVa68_xOBKb4EzKNukj1hQAl1_CWbQG0DJeWZ45uChS-0GR2sm4GanPB_ve-wsdZ3zNnLxRJlJR4qj8cJtnQ8ERlnE9U__Zp-DEkzLzR3UlW5Kyhb5njive72hRmhanlZtaYCzheZH-3BU14MZmgA19E_LFBPswjftrEGIqgeDPc2CScBSLgCEf2fRgamYK0wf-HHgE8B0gNFuaveUkGSQlNAjC29RgLNd9_2SAxpVy4VIMc");'>
+<div class="absolute inset-0 cta-overlay"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto py-40 px-6 lg:px-40 text-center text-white">
+<h2 class="text-3xl lg:text-4xl font-black leading-tight text-shadow-custom tracking-tight">
+                今日の買い物は、麺売り場で<span class="text-[#1f4ba9]">『流水麺』</span>をチェック
+            </h2>
+</div>
+</section>
+</main>
+<footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-white/10 py-12 px-6 lg:px-40">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<img src="images/logo.png" alt="シマダヤ 流水麺" class="h-6 w-auto" />
+<p class="font-bold">Copyright (C) Shimadaya Corporation. All rights reserved.</p>
+</div>
+<div class="flex gap-8 text-sm text-gray-500 font-medium">
+<a class="hover:text-primary transition-colors" href="https://www.shimadaya.co.jp/">HP</a>
+<a class="hover:text-primary transition-colors" href="https://docs.google.com/forms/d/e/1FAIpQLScq5btdm9nfZ-BwokItqlWEtImODeBngOkwVyuX0VqZRaVpPQ/viewform?embedded=true" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
+</div>
+</div>
+</footer>
+
+<script>
+(() => {
+  const img = document.getElementById("howto-image");
+  const video = document.getElementById("howto-video");
+  if (!img || !video) return;
+
+  const update = () => {
+    if (!img.naturalWidth || !img.naturalHeight) return;
+    const xPct = (Number(video.dataset.x) / img.naturalWidth) * 100;
+    const yPct = (Number(video.dataset.y) / img.naturalHeight) * 100;
+    const wPct = (Number(video.dataset.w) / img.naturalWidth) * 100;
+    const hPct = (Number(video.dataset.h) / img.naturalHeight) * 100;
+    video.style.left = `${xPct}%`;
+    video.style.top = `${yPct}%`;
+    video.style.width = `${wPct}%`;
+    video.style.height = `${hPct}%`;
+  };
+
+  if (img.complete) {
+    update();
+  } else {
+    img.addEventListener("load", update, { once: true });
+  }
+  window.addEventListener("resize", update);
+})();
+</script>
+
+</body></html>
